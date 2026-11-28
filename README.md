@@ -22,12 +22,21 @@ Depois de instalado, **o Klipo se atualiza sozinho** — você recebe as novidad
 
 ---
 
+## 🆕 Novidades da 1.1
+
+- **Modo Gameplay automático:** em lives e gameplays, a câmera do streamer vai inteira para cima e o jogo para baixo — inclusive em react e jogos parados.
+- **A IA decide quantos cortes fazer** e ordena pelo potencial (nota de 0 a 100).
+- **Editor do corte:** mova início e fim, corrija a legenda, troque título (com outros títulos da IA), enquadramento, distância da câmera, legenda e gancho, marque a pessoa que deve aparecer, ajuste o volume e tire os silêncios — e refaça só aquele corte.
+- **11 estilos de legenda**, **gancho com 6 estilos** e **identidade visual do canal** (fonte, cores, logo).
+- **Perfis de verdade:** cada canal com foto, biblioteca e agenda próprias.
+- **Cortes em 60 fps**, **.srt de cada corte** e **baixar vários cortes em .zip**.
+
 ## ✂️ Cortes com IA
 
 <p align="center"><img src="imagens/01-criar.png" alt="Tela de criar cortes" width="90%"></p>
 
-- **A IA escolhe os melhores momentos:** divide o vídeo em assuntos e escolhe os que têm mais chance de viralizar.
-- **Câmera que segue quem fala:** tela dividida automática quando duas pessoas conversam, as duas no mesmo enquadramento quando estão lado a lado.
+- **A IA escolhe os melhores momentos:** divide o vídeo em assuntos, escolhe os que têm mais chance de viralizar e decide quantos cortes valem a pena.
+- **Câmera que entende o vídeo:** segue quem fala, divide a tela em conversas e, em gameplay, mostra a câmera do streamer e o jogo.
 - **Gancho no início** em letras grandes e **títulos de manchete**.
 - **Legenda animada palavra por palavra**, que se posiciona sozinha.
 - **Esconde a legenda que já vinha no vídeo original.**
@@ -47,7 +56,7 @@ Depois de instalado, **o Klipo se atualiza sozinho** — você recebe as novidad
 | Agenda de postagens | Perfis de canal |
 |:---:|:---:|
 | <img src="imagens/05-agenda.png" alt="Agenda de postagens" width="100%"> | <img src="imagens/06-perfis.png" alt="Perfis de canal" width="100%"> |
-| Planeje quando postar cada corte no TikTok, Reels e Shorts. | Um perfil por canal, com estilo próprio e marca d'água com o seu @. |
+| Planeje quando postar cada corte no TikTok, Reels e Shorts. | Um perfil por canal: foto, biblioteca, agenda, identidade visual e marca d'água próprios. |
 
 ---
 
